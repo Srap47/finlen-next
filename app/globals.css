@@ -111,7 +111,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ── SIDEBAR ────────────────────────────────────── */
 .sidebar {
-  width: 240px; flex-shrink: 0;
+  width: 250px; flex-shrink: 0;
   background: var(--bg2);
   border-right: 1px solid var(--border);
   display: flex; flex-direction: column;

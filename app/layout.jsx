@@ -34,11 +34,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
-        {/* AppProvider makes app state (transactions, theme, etc.) available to all components */}
+      <body suppressHydrationWarning>
         <AppProvider>
           {children}
-          {/* Global toast notifications displayed on top of all content */}
           <Toasts />
         </AppProvider>
       </body>
