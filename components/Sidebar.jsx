@@ -45,7 +45,7 @@ export default function Sidebar() {
       {/* Logo section with "FL" mark and "Finlens" text */}
       <div className="sidebar-logo">
         <div className="logo-mark">SF</div>
-        <div className="logo-text">Sohom's <em>Finlen</em></div>
+        <div className="logo-text">Sohom&apos;s <em>Finlen</em></div>
       </div>
 
       {/* Main navigation section */}
